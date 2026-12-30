@@ -1,4 +1,4 @@
-# GyanSaathi — Play • Explore • Learn
+# LittleSteps — Play • Explore • Learn
 
 A playful English and Hindi learning game for young children, featuring a friendly elephant learning companion.
 
