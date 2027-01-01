@@ -65,3 +65,12 @@ This package includes a web app manifest, app icons and a service worker. Upload
 After the latest GitHub Pages deployment succeeds, open `https://chhote07.github.io/LittleSteps/` in Chrome. On desktop, use the install icon in the address bar (or Chrome menu → Cast, save and share → Install page as app). On Android Chrome, use the three-dot menu → Install app (or Add to Home screen). On iPhone/iPad Safari, use Share → Add to Home Screen.
 
 The first visit must be online so the service worker can install. If Chrome still says the app cannot be installed, check DevTools → Application → Manifest and Service Workers, and confirm all three PWA files return successfully from the site.
+
+
+## My Pictures gallery
+
+Open **Explore More → My Pictures** to browse the built-in English and Hindi picture collections. The gallery loads its images directly from `assets/english/` and `assets/hindi/` using `assets/manifest.js`; no manual photo import is needed. Use the All, English, हिंदी, and My own filters. Parents can still add personal photos in the Parent area.
+
+
+## App icon
+The app uses the supplied LittleSteps elephant artwork for the browser favicon, Android/PWA icons (192px and 512px), maskable icon, and iOS home-screen icon.
