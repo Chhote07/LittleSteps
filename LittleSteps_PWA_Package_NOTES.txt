@@ -1,1 +1,3 @@
 My Pictures now automatically displays built-in English and Hindi assets in a filterable gallery. See README.md.
+
+Version update: English/Hindi mapping corrections, Hindi counting 1–20, Magic Color guided/free modes, and expanded colouring objects.

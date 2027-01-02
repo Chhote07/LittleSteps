@@ -1,5 +1,5 @@
-const CACHE_NAME = 'littlesteps-pwa-v2';
-const APP_SHELL = ['./', './index.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png', './icons/favicon-32.png', './icons/apple-touch-icon.png'];
+const CACHE_NAME = 'littlesteps-pwa-v3';
+const APP_SHELL = ['./', './index.html', './manifest.json', './assets/manifest.js', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png', './icons/favicon-32.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
 });
